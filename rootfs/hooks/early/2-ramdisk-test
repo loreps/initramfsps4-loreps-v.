@@ -1,2 +1,2 @@
 #!/bin/sh
-ewarn "Ramdisk test skipped"
+ewarn "Skipped ramdisk test"
