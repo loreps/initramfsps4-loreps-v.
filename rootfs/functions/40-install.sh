@@ -13,7 +13,7 @@ ps4_wait_disks() {
 }
 
 ps4_fsck() {
-	ewarn "Skipping auto fsck" 
+	ewarn "Skipped auto fsck" 
 }
 
 ps4_release_image() {
