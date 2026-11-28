@@ -1,2 +1,2 @@
 #!/bin/sh
-ewarn skip eject disk
+ewarn "Skipped eject disk"
